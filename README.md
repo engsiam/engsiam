@@ -1,133 +1,70 @@
-<!-- 🔥 PREMIUM HERO BANNER -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:00e676&height=220&section=header&text=Shohrab%20Hossain&fontSize=46&fontColor=ffffff&desc=SaaS%20Systems%20Engineer%20|%20Full%20Stack%20Developer&descAlignY=65" />
+  <img src="assets/banner.png" alt="Md. Shohrab Hossain — INFINISOFT TECHNOLOGY" width="100%" />
 </p>
 
-<h1 align="center">🚀 Building scalable SaaS systems for real-world business use</h1>
+## 🚀 Building scalable SaaS systems for real-world business use
 
-<p align="center">
-I design scalable SaaS systems for real users, real data, and real business workflows.
-</p>
+**Full-stack engineer building fast software for real businesses.**
+Founder-side builder at [INFINISOFT TECHNOLOGY](https://infinisoftech.com) · Bangladesh · Open to remote work
 
-<p align="center"><b>Next.js • Node.js • MongoDB • System Design</b></p>
+I build production web apps and SaaS systems with **Next.js, React, Node.js and TypeScript** — booking systems, e-commerce, dashboards and business tools that have to work every day, not just in a demo.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00e676&center=true&vCenter=true&width=600&lines=Production-Ready+SaaS+Systems;Scalable+Backend+Architecture;Real-World+System+Design" />
-</p>
+Lately I have been going deeper into **Rust**: small, very fast desktop tools that anyone can download, use and contribute to. That work lives here, in the open.
 
----
+## ⭐ Featured project — Offizonee
 
-## 🧠 About Me
+**[Offizonee](https://offizonee.vercel.app)** is a production-grade workspace & apartment booking SaaS — the project I have put the most work into. Multi-role dashboards for admins, hosts and users, listing management, booking workflows and scalable backend architecture, built with **Next.js, Node.js, MongoDB and Prisma**.
 
-I engineer **production-grade SaaS platforms and full-stack applications**
-focused on **performance, scalability, and real-world business impact**.
+![Offizonee](assets/offizonee.jpg)
 
-- Built and deployed real-world systems  
-- Focused on clean architecture & maintainability  
-- Designed for scalability and long-term growth  
-- Solving real-world SaaS problems with production-ready solutions  
+🌐 Live: [offizonee.vercel.app](https://offizonee.vercel.app) · 💻 Code: [github.com/engsiam/offizonee](https://github.com/engsiam/offizonee)
 
+## ⚡ INFINISOFT Open Tools
 
----
+Free, open-source desktop tools. No ads, no nagware, no account needed.
 
-## 🚀 Featured Project
-
-### 🔹 Offizonee — Workspace & Apartment Booking SaaS
-
-A **production-ready SaaS platform** for managing workspace and apartment rentals,
-featuring multi-role dashboards and scalable backend architecture.
-
-#### 🔑 Key Features
-
-* 🏢 Host listing & management
-* 🔍 Smart search & booking system
-* 🛠️ Admin approval & control panel
-* 📊 Role-based dashboards (Admin • Host • User)
-* 📈 Designed to support scalable multi-user workflows and production deployment
-
-
-
-#### ⚙️ Tech Stack
-
-Next.js • Node.js • MongoDB • Prisma
-
-#### 💡 Highlights
-
-* 🧠 Engineered for performance, scalability, and real-world usability
-* 🚀 Designed as a production-ready SaaS system architecture
-* 💼 Built for real-world rental businesses and workflows
-
-🌐 Live: https://offizonee.vercel.app
-
-📸 Preview:
-
-![Offizonee](https://i.ibb.co.com/v4bds1mk/1.png)
-
----
+| Tool | What it does | Stack |
+| --- | --- | --- |
+| **[BoltArc](https://github.com/engsiam/boltarc)** | A fast archive manager for Windows — create and extract ZIP, TAR.ZST and TAR.GZ, browse inside archives, verify integrity. Desktop app + CLI. [Download v0.1.0](https://github.com/engsiam/boltarc/releases/tag/v0.1.0) | Rust · Tauri · React |
+| _Next tool_ | One new useful tool at a time. Suggestions welcome — open an issue on BoltArc. | Rust |
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,ts,js" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
-</p>
-
-### 🔧 DevOps & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,figma" />
-</p>
-
----
+- **Frontend:** Next.js · React · Tailwind CSS · TypeScript · JavaScript
+- **Backend:** Node.js · Express · NestJS · MongoDB · Firebase · Rust
+- **DevOps & Tools:** Docker · Git · GitHub · Vercel · Postman · Figma
 
 ## 📊 GitHub Insights
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=engsiam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=engsiam&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://streak-stats.demolab.com?user=engsiam&theme=tokyonight&hide_border=true" alt="GitHub streak" height="160" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=engsiam&theme=tokyonight&hide_border=true" height="160"/>
-</p>
+## 🚀 Recent releases
 
----
+- **[BoltArc v0.1.0](https://github.com/engsiam/boltarc/releases/tag/v0.1.0)** — fast open-source archive manager for Windows (Rust + Tauri), 2.45 MB installer, no nagware
+- **[Offizonee](https://offizonee.vercel.app)** — production SaaS, live
 
-## 📬 Let’s Work Together
+## ✍️ Writing & teaching
+
+- **Build & Ship** — my [LinkedIn newsletter](https://www.linkedin.com/in/md-shohrab-hossain-dev) on building real software, two editions a week
+- **[Rust A to Z](https://www.youtube.com/@lws007)** — a 90-day Bangla Rust series on YouTube
+
+## Selected work
+
+- **[FlowForge](https://github.com/engsiam/flowforge-typescript-demo)** — team project & task management. Next.js 15, TypeScript strict, Prisma/PostgreSQL, tested with vitest.
+- **[Arqivo ProjectHub](https://github.com/engsiam/arqivo-projecthub)** — full-stack project management with Laravel + React.
+- **[Coderza Studio API](https://github.com/engsiam/coderza-studio-api)** — NestJS backend with Swagger-documented API.
+- **[smartStock](https://github.com/engsiam/smartStock)** — inventory & POS management for small shops.
+
+## 📬 Let's Work Together
 
 <p align="center"><b>Available for freelance SaaS projects & collaborations</b></p>
 
 <p align="center">
-  <a href="mailto:shohrab.hossain36@gmail.com">
-    <img src="https://img.shields.io/badge/Email-00e676?style=for-the-badge&logo=gmail&logoColor=black"/>
-  </a>
-  <a href="https://www.linkedin.com/in/md-shohrab-hossain-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-00e676?style=for-the-badge&logo=linkedin&logoColor=black"/>
-  </a>
-  <a href="https://shohrab.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-00e676?style=for-the-badge&logo=vercel&logoColor=black"/>
-  </a>
+  🌐 <a href="https://infinisoftech.com">infinisoftech.com</a> ·
+  💼 <a href="https://www.linkedin.com/in/md-shohrab-hossain-dev">LinkedIn</a> ·
+  🧑‍💻 <a href="https://shohrab.vercel.app">Portfolio</a>
 </p>
 
----
-
-## 🎯 Core Focus
-
-* SaaS Product Development
-* Scalable Backend Architecture
-* Performance Optimization
-* Clean & Maintainable Systems
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e676,100:0f2027&height=100&section=footer"/>
-</p>
+> If a tool here saves you time, a ⭐ on the repo helps other people find it. Issues and pull requests are welcome — especially first-time contributors.
