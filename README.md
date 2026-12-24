@@ -25,7 +25,7 @@ Free, open-source desktop tools. No ads, no nagware, no account needed.
 
 | Tool | What it does | Stack |
 | --- | --- | --- |
-| **[BoltArc](https://github.com/engsiam/boltarc)** | A fast archive manager for Windows — ZIP/TAR.ZST/TAR.GZ + 7z/RAR extraction, Explorer right-click menu, AES-256 password ZIP, split archives, search inside archives, dark theme + বাংলা UI. Desktop app + CLI. [Download v0.5.2](https://github.com/engsiam/boltarc/releases/tag/v0.5.2) | Rust · Tauri · React |
+| **[BoltArc](https://github.com/engsiam/boltarc)** | A fast archive manager for Windows — ZIP/TAR.ZST/TAR.GZ + 7z/RAR extraction, Explorer right-click menu, AES-256 password ZIP, split archives, search inside archives, dark theme + বাংলা UI. Desktop app + CLI. [Download v0.5.2](https://github.com/engsiam/boltarc/releases/tag/v0.6.0) | Rust · Tauri · React |
 | _Next tool_ | One new useful tool at a time. Suggestions welcome — open an issue on BoltArc. | Rust |
 
 ## 🛠️ Tech Stack
@@ -42,7 +42,7 @@ Free, open-source desktop tools. No ads, no nagware, no account needed.
 
 ## 🚀 Recent releases
 
-- **[BoltArc v0.5.2](https://github.com/engsiam/boltarc/releases/tag/v0.5.2)** — fast open-source archive manager for Windows (Rust + Tauri): Explorer right-click, 7z/RAR extraction, AES-256 ZIP, split archives, search inside archives, dark + বাংলা UI, ~2.9 MB installer, no nagware
+- **[BoltArc v0.6.0](https://github.com/engsiam/boltarc/releases/tag/v0.6.0)** — fast open-source archive manager for Windows (Rust + Tauri): Explorer right-click, 7z/RAR extraction, AES-256 ZIP, split archives, search inside archives, dark + বাংলা UI, ~2.9 MB installer, no nagware
 - **[Offizonee](https://offizonee.vercel.app)** — production SaaS, live
 
 ## ✍️ Writing & teaching
