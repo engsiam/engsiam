@@ -17,7 +17,7 @@ Lately I have been going deeper into **Rust**: small, very fast desktop tools th
 
 ![Offizonee](assets/offizonee.jpg)
 
-🌐 Live: [offizonee.vercel.app](https://offizonee.vercel.app) · 💻 Code: [github.com/engsiam/offizonee](https://github.com/engsiam/offizonee)
+🌐 Live: [offizonee.vercel.app](https://offizonee.vercel.app)
 
 ## ⚡ INFINISOFT Open Tools
 
