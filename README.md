@@ -26,7 +26,7 @@ Free, open-source desktop tools. No ads, no nagware, no account needed.
 | Tool | What it does | Stack |
 | --- | --- | --- |
 | **[BoltArc](https://github.com/engsiam/boltarc)** | A fast archive manager for Windows — ZIP/TAR.ZST/TAR.GZ/7Z creation + RAR extraction, pause/resume, Explorer right-click menu, AES-256 password ZIP, split archives, search inside archives, dark theme + বাংলা UI. Desktop app + CLI. [Download v0.6.1](https://github.com/engsiam/boltarc/releases/tag/v0.6.1) | Rust · Tauri · React |
-| _Next tool_ | One new useful tool at a time. Suggestions welcome — open an issue on BoltArc. | Rust |
+| **[SaaS Builder Skills](https://github.com/engsiam/saas-builder-skills)** | Production playbooks for Claude Code, Codex & AI coding agents — Next.js SaaS, Shopify growth, premium UI, SEO, client proposals, launches. | Agent Skills · Markdown |
 
 ## 🛠️ Tech Stack
 
